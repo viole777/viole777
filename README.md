@@ -4,14 +4,14 @@ Desenvolvedor front-end e back-end, estudante de desenvolvimento de software na 
 
 ## Projeto principal
 
-**Sentinela** — sistema hospitalar anti-erros, demo de TCC com dados sintéticos (Node.js/Express, PostgreSQL, Prisma, React, RBAC e auditoria).
+**Sentinela** — sistema hospitalar anti-erros, demo de TCC com dados sintéticos (Node.js/Express, PostgreSQL, React, RBAC e auditoria).
 
 - Repositório: https://github.com/viole777/Projeto-Sentinela
 - Demo: https://projeto-sentinela-rwir.onrender.com/
 
 ## Stack
 
-HTML · CSS · JavaScript · TypeScript · React · Vite · Node.js · Express · PostgreSQL · Prisma · Kotlin · Git
+HTML · CSS · JavaScript · TypeScript · React · Vite · Node.js · Express · PostgreSQL · Kotlin · Git
 
 ## Links
 
